@@ -1,7 +1,7 @@
 {
   "name": "voice-chat-signaling-server",
   "version": "1.0.0",
-  "description": "WebRTC signaling server for voice chat",
+  "description": "WebRTC signaling server for voice chat with messaging",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -10,7 +10,8 @@
   "dependencies": {
     "express": "^4.18.2",
     "socket.io": "^4.5.4",
-    "cors": "^2.8.5"
+    "cors": "^2.8.5",
+    "mysql2": "^3.6.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.22"

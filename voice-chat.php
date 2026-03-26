@@ -56,7 +56,7 @@ $username = isset($_GET['username']) ? htmlspecialchars($_GET['username']) : $_S
         // Pass PHP variables to JavaScript
         const roomId = '<?php echo $roomId; ?>';
         const username = '<?php echo htmlspecialchars($username); ?>';
-        const signalingServerUrl = 'https://your-backend-url.onrender.com'; // Update this after deployment
+        const signalingServerUrl = 'https://voice-chat-system.up.railway.app';
     </script>
     <script src="voice-chat.js"></script>
 </body>
